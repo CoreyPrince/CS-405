@@ -1,0 +1,3 @@
+﻿  SQL Injection.cpp
+C:\CS 405\SQL Injection\SQL Injection\SQL Injection.cpp(189,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  SQL Injection.vcxproj -> C:\CS 405\SQL Injection\x64\Debug\SQL Injection.exe

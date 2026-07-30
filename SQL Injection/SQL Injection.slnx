@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SQL Injection/SQL Injection.vcxproj" Id="eec2d836-f3d7-4d56-9669-1fb7613611f9" />
+</Solution>
