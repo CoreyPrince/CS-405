@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ExceptionHandling/ExceptionHandling.vcxproj" Id="235585b5-ceb3-48d4-baae-17cd13e6ee1a" />
+</Solution>
