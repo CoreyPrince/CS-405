@@ -1,0 +1,4 @@
+CompromisedCode.a1:Debug|Win32:C:/CS 405/CompromisedCode/CompromisedCode/CompromisedCode.cpp
+CompromisedCode.a2:Release|Win32:C:/CS 405/CompromisedCode/CompromisedCode/CompromisedCode.cpp
+CompromisedCode.a3:Debug|x64:C:/CS 405/CompromisedCode/CompromisedCode/CompromisedCode.cpp
+CompromisedCode.a4:Release|x64:C:/CS 405/CompromisedCode/CompromisedCode/CompromisedCode.cpp

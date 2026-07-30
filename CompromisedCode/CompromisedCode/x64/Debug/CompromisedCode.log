@@ -1,0 +1,7 @@
+﻿  CompromisedCode.cpp
+C:\CS 405\CompromisedCode\CompromisedCode\CompromisedCode.cpp(52,9): warning C4297: 'MySpecialType::DontThrow': function assumed not to throw an exception but does
+      C:\CS 405\CompromisedCode\CompromisedCode\CompromisedCode.cpp(52,9):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+C:\CS 405\CompromisedCode\CompromisedCode\CompromisedCode.cpp(129,5): warning C4806: '==': unsafe operation: no value of type 'bool' promoted to type 'int' can equal the given constant
+  CompromisedCode.vcxproj -> C:\CS 405\CompromisedCode\x64\Debug\CompromisedCode.exe
